@@ -1,0 +1,4 @@
+interface:
+  display_name: "运营后台广告位与发送事件"
+  short_description: "按需收集运营配置、素材与名单，保存后核对广告位和发送事件"
+  default_prompt: "用 $configure-campaign-operations 帮我配置活动的广告位或发送事件。"
